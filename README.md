@@ -1,5 +1,7 @@
 # Fast Hadamard Transform in CUDA, with a PyTorch interface
 
+> **Note (fork):** This fork adds `compute_120` (sm_120) support for NVIDIA Blackwell GPUs (RTX 5090 등). CUDA 12.8 이상 환경에서 `no kernel image available` 에러 없이 동작합니다.
+
 Features:
 - Support fp32, fp16, bf16, for dimension up to 32768.
 - Implicitly pad with zeros if dimension is not a power of 2.
